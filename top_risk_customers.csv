@@ -1,0 +1,358 @@
+CustomerID,churn_prob,Retention_Offer
+1,0.8196796523501774,Offer cashback + personalized meal
+2,0.9989587800762987,Loyalty reward program
+3,0.868391997315883,Offer cashback + personalized meal
+4,0.9939401757956633,Offer cashback + personalized meal
+5,0.7392123476419977,Offer cashback + personalized meal
+6,0.8457139031585893,Loyalty reward program
+8,0.953145811599918,Offer cashback + personalized meal
+9,0.9999997519062698,Offer cashback + personalized meal
+12,0.9966859546528939,Loyalty reward program
+13,0.9567003520570612,Resolve complaints + 20% discount
+14,0.6290118049929271,Resolve complaints + 20% discount
+16,0.9219995111558847,Resolve complaints + 20% discount
+17,0.7610234479091934,Offer cashback + personalized meal
+18,0.9952191691530805,Offer cashback + personalized meal
+20,0.9994584495379036,Resolve complaints + 20% discount
+22,0.7415759491930397,Offer cashback + personalized meal
+23,0.9695867349732199,Resolve complaints + 20% discount
+24,0.7158081311925762,Loyalty reward program
+26,0.9015201201434986,Offer cashback + personalized meal
+28,0.9999993380419275,Offer cashback + personalized meal
+29,0.9999829737941973,Offer cashback + personalized meal
+32,0.9994012724204516,Offer cashback + personalized meal
+33,0.8735971108437145,Offer cashback + personalized meal
+35,0.9742226202167776,Offer cashback + personalized meal
+36,0.9989658131183533,Offer cashback + personalized meal
+37,0.9247623061976251,Offer cashback + personalized meal
+38,0.8149703109515497,Loyalty reward program
+39,0.9784651634715089,Offer cashback + personalized meal
+40,0.9057212065158889,Offer cashback + personalized meal
+42,0.6633371783457668,Loyalty reward program
+43,0.9441335452880483,Loyalty reward program
+45,0.974563916541718,Loyalty reward program
+46,0.9960201343326736,Offer cashback + personalized meal
+47,0.7466673159853358,Resolve complaints + 20% discount
+48,0.8290050129908451,Loyalty reward program
+49,0.9999996208143745,Loyalty reward program
+50,0.7795903998409919,Resolve complaints + 20% discount
+51,0.9999932118244736,Loyalty reward program
+52,0.9567862238901442,Loyalty reward program
+53,0.9718295041654932,Offer cashback + personalized meal
+55,0.9515934005687473,Resolve complaints + 20% discount
+56,0.9441325458956342,Loyalty reward program
+57,0.6278236246825006,Resolve complaints + 20% discount
+58,0.9511409484207811,Loyalty reward program
+59,0.9992848441829246,Offer cashback + personalized meal
+60,0.8878713784807755,Offer cashback + personalized meal
+65,0.9735156715715677,Offer cashback + personalized meal
+66,0.9369671161856981,Offer cashback + personalized meal
+67,0.6648506328289181,Loyalty reward program
+69,0.840414136536706,Loyalty reward program
+70,0.9893640205680643,Offer cashback + personalized meal
+72,0.9999999959678525,Offer cashback + personalized meal
+73,0.9810309407170491,Resolve complaints + 20% discount
+74,0.9999988162680594,Resolve complaints + 20% discount
+77,0.8155242800273058,Resolve complaints + 20% discount
+78,0.9999971283854722,Offer cashback + personalized meal
+79,0.9155415955206974,Resolve complaints + 20% discount
+80,0.9549400323376879,Offer cashback + personalized meal
+81,0.9999927421443647,Offer cashback + personalized meal
+82,0.9548403793013898,Resolve complaints + 20% discount
+83,0.9999999947066396,Resolve complaints + 20% discount
+84,0.9472570850270025,Offer cashback + personalized meal
+85,0.982277014923253,Offer cashback + personalized meal
+86,0.9999993000002256,Offer cashback + personalized meal
+87,0.9999544952185784,Offer cashback + personalized meal
+88,0.9999618752896152,Loyalty reward program
+89,0.9462955719698193,Offer cashback + personalized meal
+91,0.9573166500315489,Offer cashback + personalized meal
+94,0.9886344740645265,Loyalty reward program
+95,0.6608791743008405,Offer cashback + personalized meal
+96,0.9047073769729373,Loyalty reward program
+97,0.9973902577949997,Offer cashback + personalized meal
+98,0.9999993184704392,Resolve complaints + 20% discount
+100,0.9952151322265971,Loyalty reward program
+101,0.9389183260330308,Resolve complaints + 20% discount
+102,0.8402830936707123,Offer cashback + personalized meal
+103,0.8201724157720076,Offer cashback + personalized meal
+104,0.8801754021715427,Offer cashback + personalized meal
+105,0.9221313380823597,Loyalty reward program
+106,0.9999999759297394,Offer cashback + personalized meal
+107,0.9976420230472243,Resolve complaints + 20% discount
+108,0.9429154767299479,Offer cashback + personalized meal
+109,0.950130933805194,Resolve complaints + 20% discount
+110,0.9999300975458868,Offer cashback + personalized meal
+111,0.9849884010575303,Loyalty reward program
+112,0.8720818050000632,Resolve complaints + 20% discount
+113,0.6053902931535544,Offer cashback + personalized meal
+114,0.7939382859052775,Offer cashback + personalized meal
+116,0.8345965787911751,Loyalty reward program
+117,0.9444448485353135,Loyalty reward program
+118,0.9401161914555742,Offer cashback + personalized meal
+119,0.9365904195980987,Offer cashback + personalized meal
+120,0.9989298430807712,Resolve complaints + 20% discount
+122,0.9922535116318087,Loyalty reward program
+123,0.6038697950971739,Offer cashback + personalized meal
+124,0.9743797852313135,Resolve complaints + 20% discount
+125,0.9629053591312395,Offer cashback + personalized meal
+126,0.8222590954300236,Loyalty reward program
+127,0.9670812426892865,Loyalty reward program
+129,0.998862646323,Resolve complaints + 20% discount
+130,0.9866158129196729,Offer cashback + personalized meal
+131,0.9922652749189141,Loyalty reward program
+132,0.9983905116556415,Loyalty reward program
+134,0.710083079453578,Resolve complaints + 20% discount
+135,0.9940642010609069,Resolve complaints + 20% discount
+136,0.9399084017356558,Offer cashback + personalized meal
+139,0.9049027125088589,Loyalty reward program
+141,0.9152366413414524,Offer cashback + personalized meal
+143,0.9974589435936398,Resolve complaints + 20% discount
+144,0.9557586520338476,Loyalty reward program
+145,0.7902604612687476,Resolve complaints + 20% discount
+146,0.9625454635264413,Offer cashback + personalized meal
+147,0.7759162040126162,Resolve complaints + 20% discount
+148,0.9999998665178595,Loyalty reward program
+149,0.9970503365187051,Offer cashback + personalized meal
+150,0.9911393713152477,Loyalty reward program
+151,0.7338048552505757,Resolve complaints + 20% discount
+152,0.9829614204023391,Loyalty reward program
+154,0.9999999898692332,Loyalty reward program
+155,0.9247032767983739,Offer cashback + personalized meal
+156,0.9843958703255522,Resolve complaints + 20% discount
+157,0.7631760463108326,Offer cashback + personalized meal
+158,0.9996572374102543,Offer cashback + personalized meal
+161,0.9996965718085823,Loyalty reward program
+163,0.9046882794634162,Loyalty reward program
+166,0.999999341401662,Loyalty reward program
+167,0.9794841955533192,Offer cashback + personalized meal
+169,0.9470077902467289,Offer cashback + personalized meal
+170,0.8491815770500946,Loyalty reward program
+171,0.9512444739125048,Offer cashback + personalized meal
+172,0.8492901627552961,Offer cashback + personalized meal
+173,0.993061083710821,Offer cashback + personalized meal
+174,0.9999341758543032,Loyalty reward program
+175,0.998669354333405,Loyalty reward program
+177,0.9966873550191525,Offer cashback + personalized meal
+178,0.8851729866211145,Offer cashback + personalized meal
+179,0.9568212760842982,Offer cashback + personalized meal
+183,0.9314855557518034,Resolve complaints + 20% discount
+184,0.9999999934052803,Loyalty reward program
+186,0.9351700682618275,Offer cashback + personalized meal
+187,0.9098352805459716,Loyalty reward program
+189,0.7585944432628325,Loyalty reward program
+190,0.6324402741573149,Loyalty reward program
+192,0.9620457954930886,Loyalty reward program
+193,0.9901186728286823,Loyalty reward program
+195,0.6946330405182449,Loyalty reward program
+196,0.8900693418130267,Offer cashback + personalized meal
+197,0.9471616587611696,Resolve complaints + 20% discount
+198,0.9819247593267523,Offer cashback + personalized meal
+199,0.9213373770279095,Offer cashback + personalized meal
+200,0.9996250901955162,Resolve complaints + 20% discount
+206,0.9557001851317449,Loyalty reward program
+207,0.7028675460570457,Loyalty reward program
+208,0.981152517480173,Loyalty reward program
+209,0.7187318386080839,Offer cashback + personalized meal
+210,0.6199571674364417,Offer cashback + personalized meal
+212,0.9348945401505095,Offer cashback + personalized meal
+214,0.9280400308990208,Loyalty reward program
+215,0.9999999210770065,Resolve complaints + 20% discount
+216,0.7981555046042096,Offer cashback + personalized meal
+217,0.6036669026802052,Offer cashback + personalized meal
+219,0.9942965397328971,Offer cashback + personalized meal
+221,0.9848118299837257,Offer cashback + personalized meal
+223,0.6134707870658492,Resolve complaints + 20% discount
+224,0.9098352805459716,Loyalty reward program
+225,0.9995825022503807,Loyalty reward program
+228,0.9995966034051815,Resolve complaints + 20% discount
+229,0.943796102615449,Loyalty reward program
+231,0.9461201178495157,Offer cashback + personalized meal
+232,0.9848054859670717,Loyalty reward program
+234,0.9995311777270613,Offer cashback + personalized meal
+235,0.9999992502957146,Loyalty reward program
+236,0.9768565045547505,Offer cashback + personalized meal
+237,0.969170595233006,Offer cashback + personalized meal
+238,0.826145561249832,Loyalty reward program
+239,0.810461222063577,Offer cashback + personalized meal
+241,0.9939401757956633,Offer cashback + personalized meal
+242,0.8056663594650412,Offer cashback + personalized meal
+245,0.8936833190431601,Offer cashback + personalized meal
+247,0.9430660877199615,Offer cashback + personalized meal
+249,0.9568931597443272,Resolve complaints + 20% discount
+251,0.9255257989401713,Loyalty reward program
+253,0.9996071854413477,Loyalty reward program
+254,0.9722831660122757,Loyalty reward program
+256,0.9972430264177063,Offer cashback + personalized meal
+258,0.9755792035783172,Offer cashback + personalized meal
+260,0.9740409705718315,Loyalty reward program
+261,0.9356753669408949,Loyalty reward program
+263,0.8924509599333055,Offer cashback + personalized meal
+264,0.9028970740266021,Loyalty reward program
+265,0.9793216695283954,Loyalty reward program
+267,0.9865374590978536,Loyalty reward program
+268,0.9991348683899932,Offer cashback + personalized meal
+269,0.9938130615922577,Offer cashback + personalized meal
+271,0.9999972254142825,Resolve complaints + 20% discount
+272,0.9751264976860516,Offer cashback + personalized meal
+273,0.9548439813430658,Offer cashback + personalized meal
+274,0.9794756725901872,Offer cashback + personalized meal
+275,0.9880744009573366,Loyalty reward program
+276,0.9999999910397647,Loyalty reward program
+278,0.7362823228469495,Resolve complaints + 20% discount
+279,0.9886189366581577,Loyalty reward program
+280,0.8964860472650175,Offer cashback + personalized meal
+282,0.9999999232133051,Offer cashback + personalized meal
+283,0.9999324020211517,Resolve complaints + 20% discount
+284,0.9900729340368581,Offer cashback + personalized meal
+285,0.9795670349547284,Offer cashback + personalized meal
+286,0.9758984381539145,Resolve complaints + 20% discount
+287,0.804801835110659,Offer cashback + personalized meal
+288,0.9438185920845467,Offer cashback + personalized meal
+289,0.9371856686083069,Loyalty reward program
+290,0.990001833076816,Offer cashback + personalized meal
+293,0.9968839880338886,Offer cashback + personalized meal
+294,0.9808978929080212,Loyalty reward program
+295,0.9547094409893914,Loyalty reward program
+296,0.9860212500137129,Offer cashback + personalized meal
+297,0.9991914944544069,Offer cashback + personalized meal
+300,0.6169554176476306,Offer cashback + personalized meal
+301,0.9642687425719845,Offer cashback + personalized meal
+303,0.6097925878639289,Resolve complaints + 20% discount
+304,0.6890045544912364,Offer cashback + personalized meal
+305,0.9994733238439278,Offer cashback + personalized meal
+307,0.9740060074544297,Loyalty reward program
+308,0.9999618752896152,Loyalty reward program
+309,0.9049320107540255,Resolve complaints + 20% discount
+312,0.7958739258535598,Offer cashback + personalized meal
+313,0.9098866705251195,Offer cashback + personalized meal
+314,0.7047467317736051,Offer cashback + personalized meal
+316,0.7907382672768339,Loyalty reward program
+317,0.9643106566195937,Loyalty reward program
+319,0.8532832557655822,Offer cashback + personalized meal
+321,0.9975628590687773,Offer cashback + personalized meal
+323,0.9999998745191208,Offer cashback + personalized meal
+324,0.9999990224512129,Resolve complaints + 20% discount
+326,0.9999995949216844,Offer cashback + personalized meal
+327,0.9997628240847082,Offer cashback + personalized meal
+328,0.9549400323376879,Offer cashback + personalized meal
+329,0.9659734461728475,Resolve complaints + 20% discount
+331,0.9976891425392251,Loyalty reward program
+332,0.9999807495975928,Offer cashback + personalized meal
+333,0.9894268692571337,Resolve complaints + 20% discount
+334,0.9566300329956693,Resolve complaints + 20% discount
+336,0.999999967268026,Loyalty reward program
+337,0.9999991059222426,Offer cashback + personalized meal
+338,0.8219658217037691,Offer cashback + personalized meal
+339,0.6766970740795619,Loyalty reward program
+340,0.9999972982265602,Offer cashback + personalized meal
+341,0.9999999920817685,Offer cashback + personalized meal
+344,0.8003223753050168,Resolve complaints + 20% discount
+345,0.9999999357217607,Offer cashback + personalized meal
+347,0.9493109124900397,Offer cashback + personalized meal
+348,0.9686761054891737,Loyalty reward program
+350,0.9451801889121804,Loyalty reward program
+351,0.751980957252585,Offer cashback + personalized meal
+352,0.6297364634104883,Loyalty reward program
+353,0.8452081072430666,Loyalty reward program
+354,0.9310294309571687,Offer cashback + personalized meal
+355,0.9643727555625695,Offer cashback + personalized meal
+356,0.9851120603048329,Resolve complaints + 20% discount
+357,0.8396708810657674,Offer cashback + personalized meal
+358,0.729637756035619,Offer cashback + personalized meal
+359,0.9999516347899892,Offer cashback + personalized meal
+361,0.8256003382325748,Loyalty reward program
+362,0.9999967532497799,Offer cashback + personalized meal
+363,0.9990541760843707,Resolve complaints + 20% discount
+364,0.9827614246200761,Offer cashback + personalized meal
+365,0.988990030494037,Resolve complaints + 20% discount
+367,0.9557944992178246,Offer cashback + personalized meal
+368,0.6257344305790089,Offer cashback + personalized meal
+369,0.9869044761086774,Resolve complaints + 20% discount
+370,0.8130443662029004,Loyalty reward program
+371,0.8658879453960842,Loyalty reward program
+373,0.9747184099999076,Offer cashback + personalized meal
+374,0.7333816709521493,Offer cashback + personalized meal
+376,0.9999993803544149,Loyalty reward program
+377,0.9392487183178084,Loyalty reward program
+378,0.9343957079329508,Offer cashback + personalized meal
+379,0.9883815059950806,Loyalty reward program
+380,0.7835697353080917,Offer cashback + personalized meal
+381,0.817340868770122,Offer cashback + personalized meal
+382,0.9991403489020274,Offer cashback + personalized meal
+383,0.8748739856857698,Offer cashback + personalized meal
+384,0.982277014923253,Offer cashback + personalized meal
+386,0.6304155163765298,Loyalty reward program
+387,0.9999999361022166,Loyalty reward program
+390,0.6483337168003702,Offer cashback + personalized meal
+391,0.9050215591708017,Loyalty reward program
+392,0.8859147396203809,Loyalty reward program
+393,0.9999643726231547,Loyalty reward program
+395,0.9991388907836797,Loyalty reward program
+396,0.9171574503362045,Offer cashback + personalized meal
+397,0.9084373034077433,Offer cashback + personalized meal
+398,0.9573083727319514,Loyalty reward program
+399,0.9663180805210188,Offer cashback + personalized meal
+401,0.9774552424213421,Offer cashback + personalized meal
+402,0.9999996828523057,Offer cashback + personalized meal
+405,0.7479642529030437,Offer cashback + personalized meal
+406,0.9974089542283329,Offer cashback + personalized meal
+407,0.9999485945642265,Offer cashback + personalized meal
+409,0.8553094028034577,Loyalty reward program
+410,0.9999945467288313,Resolve complaints + 20% discount
+412,0.9690187652169481,Offer cashback + personalized meal
+413,0.8077161962733316,Offer cashback + personalized meal
+415,0.9997626228986075,Loyalty reward program
+416,0.6689909185443588,Loyalty reward program
+419,0.7907717816679587,Loyalty reward program
+420,0.9998954533424689,Resolve complaints + 20% discount
+421,0.9438635456350408,Offer cashback + personalized meal
+422,0.7939382859052775,Offer cashback + personalized meal
+423,0.9826225271491651,Offer cashback + personalized meal
+424,0.8720911238050125,Offer cashback + personalized meal
+425,0.8997266221292576,Offer cashback + personalized meal
+426,0.9697226527996806,Offer cashback + personalized meal
+429,0.8591985507800766,Loyalty reward program
+430,0.9985551278136218,Resolve complaints + 20% discount
+431,0.99999954471463,Offer cashback + personalized meal
+436,0.8121403255039774,Loyalty reward program
+437,0.999997827694344,Resolve complaints + 20% discount
+438,0.6339175894000548,Loyalty reward program
+441,0.9113838541446012,Offer cashback + personalized meal
+442,0.9798306562050109,Loyalty reward program
+443,0.9986794586924731,Offer cashback + personalized meal
+444,0.9626744982169065,Resolve complaints + 20% discount
+445,0.9791025324121395,Offer cashback + personalized meal
+446,0.9813149523793298,Resolve complaints + 20% discount
+449,0.6661721263338484,Loyalty reward program
+452,0.6980517703433748,Loyalty reward program
+453,0.9775739929396396,Offer cashback + personalized meal
+454,0.9999998819406823,Loyalty reward program
+455,0.8966290090997909,Offer cashback + personalized meal
+456,0.9884009681551453,Offer cashback + personalized meal
+457,0.990587608395774,Loyalty reward program
+458,0.9988318587505359,Offer cashback + personalized meal
+461,0.8140734536211323,Loyalty reward program
+462,0.994597993233132,Offer cashback + personalized meal
+465,0.7401105209254626,Loyalty reward program
+466,0.9607013797547694,Offer cashback + personalized meal
+468,0.8633914206482477,Loyalty reward program
+471,0.9460768681043522,Offer cashback + personalized meal
+472,0.9876704773388818,Offer cashback + personalized meal
+473,0.9309406446765226,Offer cashback + personalized meal
+475,0.9995768521964454,Resolve complaints + 20% discount
+476,0.9977670498270037,Resolve complaints + 20% discount
+479,0.930558010003358,Offer cashback + personalized meal
+480,0.9852066572185862,Resolve complaints + 20% discount
+481,0.9868836176789553,Loyalty reward program
+483,0.6404128728710108,Offer cashback + personalized meal
+484,0.9996575278839588,Offer cashback + personalized meal
+485,0.9999997038788326,Offer cashback + personalized meal
+486,0.6982304987031432,Offer cashback + personalized meal
+487,0.9999999775255705,Offer cashback + personalized meal
+488,0.9387707421021146,Loyalty reward program
+491,0.6901845096638638,Loyalty reward program
+492,0.9621674698698756,Offer cashback + personalized meal
+494,0.9999992553649186,Loyalty reward program
+495,0.922192214113481,Offer cashback + personalized meal
+500,0.9906427979957693,Loyalty reward program
